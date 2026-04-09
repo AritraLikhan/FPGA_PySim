@@ -1,0 +1,68 @@
+
+=== Session 1: start at 2026-04-09 23:05:53 ===
+R1: player=A cpu=B | player_hp 9->9 | cpu_hp 9->9 | gain +0/+0 | repeat_penalty +0/+0 | cpu_reason=startup rule turn 1 | forced_block 0->0
+R2: player=A cpu=A | player_hp 9->8 | cpu_hp 9->8 | gain -1/-1 | repeat_penalty +0/+0 | cpu_reason=startup rule turn 2 | forced_block 0->0
+R3: player=A cpu=B | player_hp 8->8 | cpu_hp 8->8 | gain +0/+0 | repeat_penalty +0/+0 | cpu_reason=startup rule turn 3 hp compare | forced_block 0->0
+R4: player=A cpu=B | player_hp 8->7 | cpu_hp 8->8 | gain -1/+0 | repeat_penalty -1/+0 | cpu_reason=score max | forced_block 0->0 | scores A:2, B:7, H:-5, I:-3
+R5: player=H cpu=B | player_hp 7->9 | cpu_hp 8->8 | gain +2/+0 | repeat_penalty +0/+0 | cpu_reason=score max | forced_block 0->0 | scores A:2, B:5, H:-2, I:-1
+R6: player=B cpu=A | player_hp 9->9 | cpu_hp 8->8 | gain +0/+0 | repeat_penalty +0/+0 | cpu_reason=score max | forced_block 0->0 | scores A:8, B:-1, H:-4, I:-4
+R7: player=A cpu=A | player_hp 9->8 | cpu_hp 8->7 | gain -1/-1 | repeat_penalty +0/+0 | cpu_reason=score max | forced_block 0->0 | scores A:4, B:0, H:-4, I:-3
+R8: player=I cpu=B | player_hp 8->8 | cpu_hp 7->7 | gain +0/+0 | repeat_penalty +0/+0 | cpu_reason=score max | forced_block 0->0 | scores A:1, B:2, H:-4, I:-3
+R9: player=A cpu=A | player_hp 8->7 | cpu_hp 7->6 | gain -1/-1 | repeat_penalty +0/+0 | cpu_reason=score max | forced_block 0->0 | scores A:8, B:-1, H:-4, I:-2
+R10: player=H cpu=B | player_hp 7->9 | cpu_hp 6->6 | gain +2/+0 | repeat_penalty +0/+0 | cpu_reason=score max | forced_block 0->0 | scores A:1, B:2, H:-4, I:-3
+R11: player=B cpu=A | player_hp 9->9 | cpu_hp 6->6 | gain +0/+0 | repeat_penalty +0/+0 | cpu_reason=score max | forced_block 0->0 | scores A:8, B:-1, H:-4, I:-3
+R12: player=H cpu=A | player_hp 9->8 | cpu_hp 6->6 | gain -1/+0 | repeat_penalty +0/+0 | cpu_reason=score max | forced_block 0->0 | scores A:4, B:0, H:-4, I:-3
+R13: player=A cpu=A | player_hp 8->7 | cpu_hp 6->5 | gain -1/-1 | repeat_penalty +0/+0 | cpu_reason=score max | forced_block 0->0 | scores A:5, B:0, H:-4, I:-3
+R14: player=A cpu=B | player_hp 7->7 | cpu_hp 5->5 | gain +0/+0 | repeat_penalty +0/+0 | cpu_reason=score max | forced_block 0->0 | scores A:1, B:2, H:-4, I:-3
+R15: player=I cpu=A | player_hp 7->5 | cpu_hp 5->5 | gain -2/+0 | repeat_penalty +0/+0 | cpu_reason=score max | forced_block 0->0 | scores A:6, B:2, H:-6, I:-3
+R16: player=H cpu=B | player_hp 5->7 | cpu_hp 5->5 | gain +2/+0 | repeat_penalty +0/+0 | cpu_reason=score max | forced_block 0->0 | scores A:-1, B:2, H:-3, I:-2
+R17: player=H cpu=A | player_hp 7->6 | cpu_hp 5->5 | gain -1/+0 | repeat_penalty +0/+0 | cpu_reason=score max | forced_block 0->0 | scores A:10, B:-3, H:-4, I:-3
+R18: player=B cpu=A | player_hp 6->6 | cpu_hp 5->5 | gain +0/+0 | repeat_penalty +0/+0 | cpu_reason=score max | forced_block 0->0 | scores A:8, B:-1, H:-4, I:-3
+R19: player=A cpu=A | player_hp 6->5 | cpu_hp 5->4 | gain -1/-1 | repeat_penalty +0/+0 | cpu_reason=score max | forced_block 0->0 | scores A:4, B:0, H:-4, I:-3
+R20: player=B cpu=B | player_hp 5->5 | cpu_hp 4->4 | gain +0/+0 | repeat_penalty +0/+0 | cpu_reason=score max | forced_block 0->0 | scores A:1, B:2, H:-1, I:-3
+R21: player=B cpu=A | player_hp 5->5 | cpu_hp 4->4 | gain +0/+0 | repeat_penalty +0/+0 | cpu_reason=score max | forced_block 0->0 | scores A:7, B:-1, H:-1, I:-3
+R22: player=B cpu=A | player_hp 5->5 | cpu_hp 4->4 | gain +0/+0 | repeat_penalty +0/+0 | cpu_reason=score max | forced_block 0->0 | scores A:4, B:0, H:0, I:-1
+R23: player=H cpu=A | player_hp 5->4 | cpu_hp 4->4 | gain -1/+0 | repeat_penalty +0/+0 | cpu_reason=score max | forced_block 0->0 | scores A:4, B:0, H:0, I:-1
+R24: player=A cpu=A | player_hp 4->3 | cpu_hp 4->2 | gain -1/-2 | repeat_penalty +0/-1 | cpu_reason=score max | forced_block 0->0 | scores A:1, B:0, H:0, I:-3
+R25: player=H cpu=H | player_hp 3->5 | cpu_hp 2->4 | gain +2/+2 | repeat_penalty +0/+0 | cpu_reason=score max | forced_block 0->0 | scores A:-1, B:2, H:5, I:-3
+R26: player=H cpu=A | player_hp 5->4 | cpu_hp 4->4 | gain -1/+0 | repeat_penalty +0/+0 | cpu_reason=score max | forced_block 0->0 | scores A:8, B:2, H:-4, I:-3
+R27: player=A cpu=A | player_hp 4->3 | cpu_hp 4->3 | gain -1/-1 | repeat_penalty +0/+0 | cpu_reason=score max | forced_block 0->0 | scores A:4, B:-1, H:0, I:-3
+R28: player=B cpu=B | player_hp 3->3 | cpu_hp 3->3 | gain +0/+0 | repeat_penalty +0/+0 | cpu_reason=score max | forced_block 0->0 | scores A:-3, B:2, H:0, I:-3
+R29: player=H cpu=A | player_hp 3->2 | cpu_hp 3->3 | gain -1/+0 | repeat_penalty +0/+0 | cpu_reason=score max | forced_block 0->0 | scores A:3, B:-1, H:0, I:-3
+R30: player=B cpu=H | player_hp 2->2 | cpu_hp 3->5 | gain +0/+2 | repeat_penalty +0/+0 | cpu_reason=score max | forced_block 0->0 | scores A:2, B:0, H:3, I:1
+R31: player=B cpu=A | player_hp 2->2 | cpu_hp 5->5 | gain +0/+0 | repeat_penalty +0/+0 | cpu_reason=score max | forced_block 0->0 | scores A:6, B:0, H:-3, I:0
+R32: player=B cpu=I | player_hp 2->2 | cpu_hp 5->5 | gain +0/+0 | repeat_penalty +0/+0 | cpu_reason=score max | forced_block 0->0 | scores A:1, B:0, H:1, I:2
+R33: player=H cpu=A | player_hp 2->1 | cpu_hp 5->5 | gain -1/+0 | repeat_penalty +0/+0 | cpu_reason=score max | forced_block 0->0 | scores A:6, B:0, H:1, I:0
+R34: player=B cpu=A | player_hp 1->1 | cpu_hp 5->5 | gain +0/+0 | repeat_penalty +0/+0 | cpu_reason=score max | forced_block 0->0 | scores A:2, B:0, H:0, I:1
+R35: player=H cpu=A | player_hp 1->0 | cpu_hp 5->5 | gain -1/+0 | repeat_penalty +0/+0 | cpu_reason=score max | forced_block 0->0 | scores A:1, B:0, H:0, I:0
+
+=== Session 1: start at 2026-04-09 23:10:26 ===
+R1: player=B cpu=B | player_hp 9->9 | cpu_hp 9->9 | gain +0/+0 | repeat_penalty +0/+0 | cpu_reason=startup rule turn 1 | forced_block 0->0
+R2: player=B cpu=A | player_hp 9->9 | cpu_hp 9->9 | gain +0/+0 | repeat_penalty +0/+0 | cpu_reason=startup rule turn 2 | forced_block 0->0
+R3: player=B cpu=B | player_hp 9->9 | cpu_hp 9->9 | gain +0/+0 | repeat_penalty +0/+0 | cpu_reason=startup rule turn 3 hp compare | forced_block 0->0
+R4: player=A cpu=A | player_hp 9->8 | cpu_hp 9->8 | gain -1/-1 | repeat_penalty +0/+0 | cpu_reason=score max | forced_block 0->0 | scores A:5, B:-3, H:-2, I:-1
+R5: player=B cpu=B | player_hp 8->8 | cpu_hp 8->8 | gain +0/+0 | repeat_penalty +0/+0 | cpu_reason=score max | forced_block 0->0 | scores A:-3, B:2, H:-3, I:-3
+R6: player=A cpu=A | player_hp 8->7 | cpu_hp 8->7 | gain -1/-1 | repeat_penalty +0/+0 | cpu_reason=score max | forced_block 0->0 | scores A:3, B:-1, H:-3, I:-3
+R7: player=B cpu=B | player_hp 7->7 | cpu_hp 7->7 | gain +0/+0 | repeat_penalty +0/+0 | cpu_reason=score max | forced_block 0->0 | scores A:-2, B:4, H:-3, I:-3
+R8: player=A cpu=A | player_hp 7->6 | cpu_hp 7->6 | gain -1/-1 | repeat_penalty +0/+0 | cpu_reason=score max | forced_block 0->0 | scores A:3, B:-1, H:-3, I:-3
+R9: player=A cpu=B | player_hp 6->6 | cpu_hp 6->6 | gain +0/+0 | repeat_penalty +0/+0 | cpu_reason=score max | forced_block 0->0 | scores A:-2, B:4, H:-3, I:-3
+R10: player=H cpu=B | player_hp 6->8 | cpu_hp 6->6 | gain +2/+0 | repeat_penalty +0/+0 | cpu_reason=score tie -> block vs repeated attack | forced_block 0->0 | scores A:2, B:2, H:-5, I:-3
+R11: player=H cpu=A | player_hp 8->7 | cpu_hp 6->6 | gain -1/+0 | repeat_penalty +0/+0 | cpu_reason=score max | forced_block 0->0 | scores A:8, B:-1, H:-4, I:-4
+R12: player=B cpu=A | player_hp 7->7 | cpu_hp 6->6 | gain +0/+0 | repeat_penalty +0/+0 | cpu_reason=score max | forced_block 0->0 | scores A:8, B:-1, H:-4, I:-3
+R13: player=B cpu=A | player_hp 7->7 | cpu_hp 6->6 | gain +0/+0 | repeat_penalty +0/+0 | cpu_reason=score max | forced_block 0->0 | scores A:4, B:0, H:-4, I:-3
+R14: player=A cpu=A | player_hp 7->6 | cpu_hp 6->4 | gain -1/-2 | repeat_penalty +0/-1 | cpu_reason=score max | forced_block 0->0 | scores A:4, B:0, H:-3, I:-1
+R15: player=H cpu=B | player_hp 6->8 | cpu_hp 4->4 | gain +2/+0 | repeat_penalty +0/+0 | cpu_reason=score max | forced_block 0->0 | scores A:1, B:2, H:-1, I:-3
+R16: player=B cpu=A | player_hp 8->8 | cpu_hp 4->4 | gain +0/+0 | repeat_penalty +0/+0 | cpu_reason=score max | forced_block 0->0 | scores A:8, B:-1, H:-1, I:-3
+R17: player=B cpu=A | player_hp 8->8 | cpu_hp 4->4 | gain +0/+0 | repeat_penalty +0/+0 | cpu_reason=score max | forced_block 0->0 | scores A:4, B:0, H:-1, I:-3
+R18: player=A cpu=A | player_hp 8->7 | cpu_hp 4->3 | gain -1/-1 | repeat_penalty +0/+0 | cpu_reason=score max | forced_block 0->0 | scores A:4, B:0, H:0, I:-1
+R19: player=A cpu=B | player_hp 7->7 | cpu_hp 3->3 | gain +0/+0 | repeat_penalty +0/+0 | cpu_reason=score max | forced_block 0->0 | scores A:1, B:2, H:-1, I:-3
+R20: player=H cpu=A | player_hp 7->6 | cpu_hp 3->3 | gain -1/+0 | repeat_penalty +0/+0 | cpu_reason=score max | forced_block 0->0 | scores A:6, B:2, H:-3, I:-3
+R21: player=A cpu=A | player_hp 6->5 | cpu_hp 3->2 | gain -1/-1 | repeat_penalty +0/+0 | cpu_reason=score max | forced_block 0->0 | scores A:3, B:2, H:-1, I:-3
+R22: player=B cpu=H | player_hp 5->5 | cpu_hp 2->4 | gain +0/+2 | repeat_penalty +0/+0 | cpu_reason=score max | forced_block 0->0 | scores A:0, B:2, H:5, I:-3
+R23: player=A cpu=A | player_hp 5->4 | cpu_hp 4->3 | gain -1/-1 | repeat_penalty +0/+0 | cpu_reason=score max | forced_block 0->0 | scores A:7, B:2, H:-4, I:-3
+R24: player=H cpu=B | player_hp 4->6 | cpu_hp 3->3 | gain +2/+0 | repeat_penalty +0/+0 | cpu_reason=score max | forced_block 0->0 | scores A:2, B:4, H:-1, I:-3
+R25: player=B cpu=A | player_hp 6->6 | cpu_hp 3->3 | gain +0/+0 | repeat_penalty +0/+0 | cpu_reason=score max | forced_block 0->0 | scores A:8, B:-1, H:-1, I:-3
+R26: player=A cpu=A | player_hp 6->5 | cpu_hp 3->2 | gain -1/-1 | repeat_penalty +0/+0 | cpu_reason=score max | forced_block 0->0 | scores A:4, B:0, H:-1, I:-3
+R27: player=A cpu=H | player_hp 5->5 | cpu_hp 2->1 | gain +0/-1 | repeat_penalty +0/+0 | cpu_reason=score max | forced_block 0->0 | scores A:-1, B:2, H:5, I:-3
+R28: player=B cpu=B | player_hp 5->5 | cpu_hp 1->1 | gain +0/+0 | repeat_penalty +0/+0 | cpu_reason=score max | forced_block 0->0 | scores A:4, B:6, H:0, I:-3
+R29: player=A cpu=H | player_hp 5->5 | cpu_hp 1->0 | gain +0/-1 | repeat_penalty +0/+0 | cpu_reason=score tie -> heal on low cpu hp | forced_block 0->0 | scores A:5, B:-1, H:5, I:-4
